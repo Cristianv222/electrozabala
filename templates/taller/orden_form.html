@@ -931,7 +931,7 @@
             
             <div class="step" data-step="2">
                 <div class="step-circle">2</div>
-                <div class="step-label">Motocicleta</div>
+                <div class="step-label">Vehículo</div>
             </div>
             
             <div class="step" data-step="3">
@@ -1020,9 +1020,9 @@
                     </div>
                 </div>
 
-                <!-- ========== STEP 2: MOTOCICLETA ========== -->
+                <!-- ========== STEP 2: VEHÍCULO ========== -->
                 <div class="wizard-step" data-step="2">
-                    <h2 class="step-title">Datos de la Motocicleta</h2>
+                    <h2 class="step-title">Datos del Vehículo</h2>
                     <p class="step-subtitle">Ingrese la información del vehículo</p>
                     
                     <div class="form-row cols-4">
@@ -1210,7 +1210,7 @@
                             </div>
 
                             <div style="background: #f8f9fa; padding: 24px; border-radius: 8px; margin-bottom: 20px;">
-                                <h4 style="margin-bottom: 16px;"><i class="fas fa-motorcycle"></i> Motocicleta</h4>
+                                <h4 style="margin-bottom: 16px;"><i class="fas fa-car"></i> Vehículo</h4>
                                 <p id="resumenMoto" style="margin: 0; font-size: 16px;">-</p>
                             </div>
 
@@ -1829,7 +1829,7 @@ function validateStep(step) {
             const modelo = document.querySelector('[name="moto_modelo"]');
             
             if (!placa.value || !marca.value || !modelo.value) {
-                alert('⚠️ Complete los campos obligatorios de la motocicleta (Placa, Marca, Modelo)');
+                alert('⚠️ Complete los campos obligatorios del vehículo (Placa, Marca, Modelo)');
                 return false;
             }
             break;

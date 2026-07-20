@@ -311,7 +311,7 @@
                         </li>
                         <li>
                             <a class="dropdown-item" href="{% url 'clientes:agregar_moto' cliente.id %}">
-                                <i class="fas fa-motorcycle me-2"></i>Agregar Moto
+                                <i class="fas fa-car me-2"></i>Agregar Vehículo
                             </a>
                         </li>
                         <li>
@@ -399,7 +399,7 @@
                 <li class="nav-item" role="presentation">
                     <button class="nav-link" id="motos-tab" data-bs-toggle="tab" 
                             data-bs-target="#motos-content" type="button" role="tab">
-                        <i class="fas fa-motorcycle me-2"></i>Motos ({{ motos|length }})
+                        <i class="fas fa-car me-2"></i>Vehículos ({{ motos|length }})
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
@@ -545,12 +545,12 @@
                 <div class="tab-pane fade" id="motos-content" role="tabpanel">
                     <div class="d-flex justify-content-between align-items-center mb-3">
                         <h5>
-                            <i class="fas fa-motorcycle me-2"></i>
-                            Motos Registradas ({{ motos|length }})
-                        </h5>
-                        <a href="{% url 'clientes:agregar_moto' cliente.id %}" class="btn btn-primary">
-                            <i class="fas fa-plus me-2"></i>Agregar Moto
-                        </a>
+                        <i class="fas fa-car me-2"></i>
+                        Vehículos Registrados ({{ motos|length }})
+                    </h5>
+                    <a href="{% url 'clientes:agregar_moto' cliente.id %}" class="btn btn-primary">
+                        <i class="fas fa-plus me-2"></i>Agregar Vehículo
+                    </a>
                     </div>
                     
                     {% if motos %}
@@ -559,7 +559,7 @@
                             <div class="row align-items-center">
                                 <div class="col-md-8">
                                     <h6 class="mb-1">
-                                        <i class="fas fa-motorcycle text-primary me-2"></i>
+                                        <i class="fas fa-car text-primary me-2"></i>
                                         {{ moto.marca }} {{ moto.modelo }} - {{ moto.año }}
                                     </h6>
                                     <p class="text-muted mb-2">
@@ -594,9 +594,9 @@
                         {% endfor %}
                     {% else %}
                         <div class="text-center py-5">
-                            <i class="fas fa-motorcycle fa-3x text-muted mb-3"></i>
-                            <h5 class="text-muted">No hay motos registradas</h5>
-                            <p class="text-muted">Agregue la primera moto de este cliente.</p>
+                            <i class="fas fa-car fa-3x text-muted mb-3"></i>
+                            <h5 class="text-muted">No hay vehículos registrados</h5>
+                            <p class="text-muted">Agregue el primer vehículo de este cliente.</p>
                         </div>
                     {% endif %}
                 </div>
